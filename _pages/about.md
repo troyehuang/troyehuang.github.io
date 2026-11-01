@@ -190,6 +190,7 @@ Alexey Gavryushin\*, Dingxi Zhang\*, **Zhao Huang**\*, Alexandros Delitzas, Jiaq
 </div>
 
 # 📋 Academic Service
+- Reviewer, IEEE International Conference on Robotics and Automation (ICRA), 2027
 - Reviewer, [1st Workshop on Generative Digital Twins for Real2Sim and Sim2Real Transfer in Robotics](https://awesomedigitaltwin.github.io/2026_ICRA.html), ICRA 2026
 
 # 🌍 Visitor Map
