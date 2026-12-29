@@ -29,6 +29,7 @@ If you are interested in scene understanding and embodied AI, feel free to reach
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper has been accepted by *ICLR 2027*!
 - *2026.07*: &nbsp;🎉🎉 One paper has been accepted by *Developments in the Built Environment (DIBE)*!
 - *2026.07*: &nbsp;🎓🎓 I graduated from ETH Zurich, entitled with a *Master of Science ETH in Computer Science*!
 - *2026.06*: &nbsp;🎉🎉 Our paper **CoMind** has been accepted by *ECCV 2026*! See you in Malmö, Sweden!

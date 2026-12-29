@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Zhao Huang\n(黄曌)"
   avatar           : "images/avatar.jpg"
-  bio              : "Master student in Computer Science"
+  bio              : "Research Engineer in Embodied AI"
   location         : "Zurich, Switzerland"
-  employer         : "ETH Zurich"
+  employer         : "Stealth Startup"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=VVvWHD4AAAAJ"
-  email            : "zhahuang@ethz.ch"
+  email            : "hz138088@gmail.com"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
